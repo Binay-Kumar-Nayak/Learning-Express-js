@@ -1,0 +1,299 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | DevSpace</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0b0b12;
+            color: white;
+            min-height: 100vh;
+        }
+
+        nav {
+            padding: 25px 9%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #ffffff12;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: 800;
+        }
+
+        .logo span {
+            color: #a78bfa;
+        }
+
+        nav a {
+            color: #aaa;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 75px 25px;
+        }
+
+        .heading {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 8px 16px;
+            border: 1px solid #a78bfa55;
+            border-radius: 30px;
+            color: #c4b5fd;
+            font-size: 12px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: clamp(38px, 6vw, 58px);
+            letter-spacing: -2px;
+            margin-bottom: 15px;
+        }
+
+        h1 span {
+            background: linear-gradient(90deg, #a78bfa, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .heading p {
+            color: #9999a8;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        .contact-box {
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            background: #12121b;
+            border: 1px solid #ffffff15;
+            border-radius: 18px;
+            overflow: hidden;
+        }
+
+        .info {
+            padding: 40px;
+            background: linear-gradient(145deg, #21183a, #15101f);
+        }
+
+        .info h2 {
+            font-size: 25px;
+            margin-bottom: 15px;
+        }
+
+        .info > p {
+            color: #aaa0bd;
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 40px;
+        }
+
+        .detail {
+            margin-bottom: 28px;
+        }
+
+        .detail h3 {
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+
+        .detail p {
+            color: #aaa0bd;
+            font-size: 13px;
+        }
+
+        .form {
+            padding: 40px;
+        }
+
+        .form h2 {
+            font-size: 23px;
+            margin-bottom: 30px;
+        }
+
+        .field {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            font-size: 13px;
+            margin-bottom: 9px;
+            color: #ccc;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 14px;
+            background: #0b0b12;
+            border: 1px solid #ffffff20;
+            border-radius: 8px;
+            color: white;
+            font-family: inherit;
+            font-size: 13px;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        input:focus, textarea:focus {
+            border-color: #a78bfa;
+        }
+
+        textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            background: #a78bfa;
+            color: #0b0b12;
+            font-weight: 700;
+            font-size: 14px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #c4b5fd;
+            transform: translateY(-2px);
+        }
+
+        footer {
+            padding: 22px 9%;
+            border-top: 1px solid #ffffff12;
+            text-align: center;
+            color: #777;
+            font-size: 12px;
+        }
+
+        @media (max-width: 700px) {
+            .contact-box {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                padding: 50px 18px;
+            }
+
+            .info, .form {
+                padding: 30px 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">Dev<span>Space.</span></div>
+        <a href="/">← Back to Home</a>
+    </nav>
+
+    <main class="container">
+
+        <div class="heading">
+            <div class="tag">✦ GET IN TOUCH</div>
+
+            <h1>Let's <span>Connect.</span></h1>
+
+            <p>
+                Have a question or an interesting idea?
+                We'd love to hear from you.
+            </p>
+        </div>
+
+        <div class="contact-box">
+
+            <div class="info">
+                <h2>Contact Information</h2>
+
+                <p>
+                    Feel free to reach out. We're always
+                    happy to connect and discuss new ideas.
+                </p>
+
+                <div class="detail">
+                    <h3>✉ Email</h3>
+                    <p>hello@devspace.com</p>
+                </div>
+
+                <div class="detail">
+                    <h3>📍 Location</h3>
+                    <p>Mumbai, India</p>
+                </div>
+
+                <div class="detail">
+                    <h3>⏰ Working Hours</h3>
+                    <p>Monday – Friday, 9 AM – 6 PM</p>
+                </div>
+            </div>
+
+            <div class="form">
+                <h2>Send us a message</h2>
+
+                <form>
+                    <div class="field">
+                        <label>Your Name</label>
+                        <input type="text" placeholder="Enter your name">
+                    </div>
+
+                    <div class="field">
+                        <label>Email Address</label>
+                        <input type="email" placeholder="Enter your email">
+                    </div>
+
+                    <div class="field">
+                        <label>Subject</label>
+                        <input type="text" placeholder="What is this about?">
+                    </div>
+
+                    <div class="field">
+                        <label>Message</label>
+                        <textarea placeholder="Write your message here..."></textarea>
+                    </div>
+
+                    <button type="submit">Send Message ↗</button>
+                </form>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        © 2026 DevSpace. All rights reserved.
+    </footer>
+
+</body>
+</html>
